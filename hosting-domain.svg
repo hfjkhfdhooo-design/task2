@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+<title id="title">استضافة الويب وأسماء النطاقات</title>
+<desc id="desc">مستخدم يطلب موقعًا عبر اسم النطاق، ثم يوجه DNS الطلب إلى خادم الاستضافة.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef6fb"/><stop offset="1" stop-color="#d8e9f4"/></linearGradient>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6" fill="none" stroke="#286487" stroke-width="1.5"/></marker>
+</defs>
+<rect width="1000" height="430" rx="24" fill="url(#bg)"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+  <rect x="55" y="105" width="235" height="205" rx="18" fill="#fff" stroke="#8eb4cc" stroke-width="3"/>
+  <circle cx="172" cy="165" r="34" fill="#dceaf4" stroke="#286487" stroke-width="3"/>
+  <path d="M145 165h54M172 138v54M151 144c20 18 20 44 0 62M193 144c-20 18-20 44 0 62" fill="none" stroke="#286487" stroke-width="3"/>
+  <text x="172" y="245" font-size="24" font-weight="bold" fill="#173650">المستخدم</text>
+  <text x="172" y="277" font-size="17" fill="#486274">متصفح الإنترنت</text>
+
+  <rect x="382" y="105" width="235" height="205" rx="18" fill="#fff" stroke="#8eb4cc" stroke-width="3"/>
+  <circle cx="499" cy="165" r="34" fill="#dceaf4" stroke="#286487" stroke-width="3"/>
+  <path d="M481 165h36M499 147v36M486 152l26 26M512 152l-26 26" stroke="#286487" stroke-width="3" fill="none"/>
+  <text x="499" y="245" font-size="24" font-weight="bold" fill="#173650">اسم النطاق و DNS</text>
+  <text x="499" y="277" font-size="17" fill="#486274">توجيه الاسم إلى الخادم</text>
+
+  <rect x="710" y="105" width="235" height="205" rx="18" fill="#fff" stroke="#8eb4cc" stroke-width="3"/>
+  <rect x="790" y="132" width="75" height="68" rx="7" fill="#dceaf4" stroke="#286487" stroke-width="3"/>
+  <path d="M790 154h75M790 177h75" stroke="#286487" stroke-width="3"/>
+  <circle cx="801" cy="143" r="3" fill="#286487"/><circle cx="801" cy="166" r="3" fill="#286487"/><circle cx="801" cy="189" r="3" fill="#286487"/>
+  <text x="827" y="245" font-size="24" font-weight="bold" fill="#173650">خادم الاستضافة</text>
+  <text x="827" y="277" font-size="17" fill="#486274">ملفات الموقع وقواعد البيانات</text>
+
+  <path d="M300 205h70" stroke="#286487" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M627 205h70" stroke="#286487" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="335" y="180" font-size="15" fill="#286487">طلب الموقع</text>
+  <text x="662" y="180" font-size="15" fill="#286487">تحديد الخادم</text>
+  <text x="500" y="370" font-size="22" font-weight="bold" fill="#173650">كيف يصل الزائر إلى موقع الويب؟</text>
+</g>
+</svg>
